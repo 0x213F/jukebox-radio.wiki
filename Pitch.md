@@ -96,4 +96,4 @@ The hosted service provided on `https://jukebox.radio` will be provided free of 
 
 ## Profitability
 
-So, how does Jukebox Radio make money? Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F).
+So, how does Jukebox Radio make money? Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support further development.
