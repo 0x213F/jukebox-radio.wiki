@@ -1,3 +1,23 @@
+# Sessions
+
+In order to understand these feature requests, it is recommended that you are familiar with what a session is first.
+
+* [Session wiki](https://github.com/0x213F/jukebox-radio/wiki/Session)
+
+## Music services
+
+#### Apple Music
+
+Adding Apple Music support is feasible.
+
+Apple Music is not currently supported due to a lack of engineering resources.
+
+#### SoundCloud
+
+Adding SoundCloud support is **not currently feasible**.
+
+[SoundCloud is no longer accepting new developers to access their playback API.](https://docs.google.com/forms/d/e/1FAIpQLSfNxc82RJuzC0DnISat7n4H-G7IsPQIdaMpe202iiHZEoso9w/closedform)
+
 ### Intervals
 
 #### Looping
