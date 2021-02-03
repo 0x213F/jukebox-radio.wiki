@@ -7,7 +7,9 @@ This is the temporary homepage for Jukebox Radio. From here, you may find links 
 If you are new, then you are in the right place. Here are some educational resources to get you up to speed with what Jukebox Radio is.
 
 * 4 minute pitch to give you a broad overview. ([text version](https://github.com/0x213F/jukebox-radio/wiki/Pitch)) ([audio version](https://github.com/0x213F/jukebox-radio/wiki/Pitch))
-* **Session** wiki page. ([text version](https://github.com/0x213F/jukebox-radio/wiki/Session))
+* **Session** wiki page. ([link](https://github.com/0x213F/jukebox-radio/wiki/Session))
+* **Frequently asked questions** wiki page. ([link](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions))
+* **Feature requests** wiki page. ([link](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests))
 
 ## Directory
 
