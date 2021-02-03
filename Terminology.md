@@ -1,0 +1,23 @@
+### Collection
+
+A collection of tracks. You can think of this as a one word version of the phrase "album or playlist."
+
+### Marker
+
+A marker is a point on a track that acts as a bookmark. For example, a marker could signify the start of a verse.
+
+### Interval
+
+An interval is defined by two markers in the same track. For example, an interval may represent the part of the track where a solo happens.
+
+### Player
+
+The player allows the user to use the playback controls. It also allows the user to visualize the progress in the track currently playing along with the configured intervals.
+
+### Feed
+
+The feed is the main interface that the user will be facing when music is playing. The feed is mainly comprised of:
+
+* Text comments
+* Voice recordings (and their transcriptions)
+* Player events (informing the user of track/ player changes)
