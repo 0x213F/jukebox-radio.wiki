@@ -15,4 +15,4 @@
 [**Frequently asked questions**](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions)
 <br><br>
 [**Feature requests**](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests)
-<br>
+<br><br>
