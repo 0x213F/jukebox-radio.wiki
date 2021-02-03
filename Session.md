@@ -2,28 +2,28 @@
 
 ## Music services
 
+Jukebox Radio allows users to listen to music from the following services.
+
 #### Spotify
 
-Users may listen to music from Spotify.
+In order to listen to music from Spotify:
 
 * The user must have a Spotify Premium account.
-* The user approve Jukebox Radio to access to their Spotify data and features. [(Authorization Guide)](https://developer.spotify.com/documentation/general/guides/authorization-guide/)
+* The user approve Jukebox Radio to access to their Spotify data and features.
 
-_Footnotes_
+[_Frequently asked questions_](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions#spotify)
 
 #### YouTube
 
-Users may listen to music from YouTube.
+There are no authentication requirements for YouTube.
 
-There is no user authentication flow for YouTube.
-
-_Footnotes_
+[_Frequently asked questions_](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions#youtube)
 
 #### Manual upload
 
 Users may manually upload audio files. Jukebox Radio securely stores and manages these files.
 
-_Footnotes_
+[_Frequently asked questions_](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions#manual-uploads)
 
 ## Playback controls
 
@@ -70,11 +70,11 @@ Markers persist outside of a queue instance. For example, if consider the follow
 
 #### Intervals
 
-Users may create and delete intervals in a queued track. These intervals reflect how the track will be played back. The interval types supported right now include:
+Users may create and delete intervals in a queued track. These intervals reflect how the track will be played back. The interval types supported include:
 
 * Muting an interval.
 
-_Feature requests_
+[_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#intervals)
 
 #### Collection management
 
