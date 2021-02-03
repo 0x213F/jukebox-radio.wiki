@@ -1,6 +1,6 @@
 ### Collection
 
-A collection of tracks. You can think of this as a one word version of the phrase "album or playlist."
+A collection of tracks. You can think of this as a one word version of the phrase "album or playlist." [(UML)](https://github.com/0x213F/jukebox-radio-django/blob/main/uml/db_diagram.pdf)
 
 ### Marker
 
@@ -22,14 +22,14 @@ An interval is defined by two markers in the same track. For example, an interva
 
 ### Player
 
-The player allows the user to use the playback controls. It also allows the user to visualize the progress in the track currently playing along with the configured intervals.
+The player allows a user to access playback controls. It also allows the user to visualize _the current track progress_ as well as _markers and configured intervals_.
 
 ### Feed
 
-The feed is the main user interface when music is playing. The feed is mainly comprised of:
+The feed is the main user interface presented while music is playing. The feed is mainly comprised of:
 
 * Text comments
 * Voice recordings (and their transcriptions)
 * Player events (informing the user of track/ player changes)
 
-All of these items are time sensitive. Only relevant items are displayed in the feed. The feed is analogous to a live stream comments thread.
+Only relevant items are displayed in the feed. The feed is analogous to a live stream comments thread.
