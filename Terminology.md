@@ -26,8 +26,10 @@ The player allows the user to use the playback controls. It also allows the user
 
 ### Feed
 
-The feed is the main interface that the user will be facing when music is playing. The feed is mainly comprised of:
+The feed is the main user interface when music is playing. The feed is mainly comprised of:
 
 * Text comments
 * Voice recordings (and their transcriptions)
 * Player events (informing the user of track/ player changes)
+
+All of these items are time sensitive. Only relevant items are displayed in the feed. The feed is analogous to a live stream comments thread.
