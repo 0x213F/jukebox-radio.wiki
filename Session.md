@@ -29,13 +29,13 @@ Users may manually upload audio files. Jukebox Radio securely stores and manages
 
 [_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Terminology#player)
 
-### Default behavior
+### Default configuration
 
-There will be nothing playing in a user's session when the load it up for the first time.
+The session has a queue, which is initially empty. Tracks and collections ([definition](https://github.com/0x213F/jukebox-radio/wiki/Terminology#collection)) may be added to the queue.
 
-When there is nothing playing in the session, items added to the queue are not automatically played. This behavior is intentional. This allows the user to prepare their queue before listening to it. "Adding to queue" and "start playing" are decoupled.
+Since the queue is initially empty, nothing is initially playing when a session is loaded for the first time. When the first item is added to the queue, it is not automatically played. This behavior is intentional. This allows the user to _prepare the queue_ before _listening to it_.
 
-This next point may be confusing to the reader. It is more of an important technical implementation detail for engineers to be mindful of. A session is initialized with a `null` queue item "now playing." This doesn't really mean much to the end user. The only thing this enables is the ability to "rewind" all the way to the beginning. Doing that would idle the player and require the user to click "next track."
+This next point may be confusing to those unfamiliar with the underlying code that powers Jukebox Radio. This is more of an important technical implementation detail for engineers to be mindful of. A session is initialized with a `null` queue item "now playing." This doesn't really mean much to the end user. The only thing this enables is the ability to "rewind" all the way to the beginning. Doing that would idle the player and require the user to click "next track" to resume playback.
 
 ### Controls
 
@@ -120,11 +120,19 @@ While managing the queue, collection queue items may be expanded and collapsed. 
 
 ### Text comments
 
-The user 
+The user may create text comments while music is playing **or paused**.
+
+Historical text comments (relative to the currently playing track) will also be displayed.
 
 ### Voice recordings
 
+The user may create voice recordings while music is playing. The voice recording is also transcribed to text.
+
+Historical voice recordings (relative to the currently playing track) will also be displayed.
+
 ### Player updates
+
+Relevant updates to the player will be shown in the feed. This is done to give the user context and clarity on the state of the player.
 
 * Markers encountered
 * Intervals encountered
@@ -136,4 +144,14 @@ The user
 
 Default: `False`
 
-This value signifies wether the playback should 
+This value signifies wether the playback should go idle after the currently playing queue item finishes.
+
+The currently playing queue item is the highest level queue item. For example, consider the case where a collection (with 2 or greater tracks) is queued up and this setting value is `True`. Playback will go idle after the collection finishes, not after the first track of the collection finishes.
+
+### Speak voice recordings
+
+Default: `True`
+
+This value signifies wether the voice recordings should be spoken. When spoken, the playback volume dims to allow the voice recording to be heard.
+
+When this value is `False`, the voice recording is not spoken. In lieu, the user may read the voice recording transcription.
