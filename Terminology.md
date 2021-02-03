@@ -6,9 +6,19 @@ A collection of tracks. You can think of this as a one word version of the phras
 
 A marker is a point on a track that acts as a bookmark. For example, a marker could signify the start of a verse.
 
+    |--------------------------------------|
+                         ▲
+                   Start of Verse
+
 ### Interval
 
 An interval is defined by two markers in the same track. For example, an interval may represent the part of the track where a solo happens.
+
+                                End of solo
+                                     ▼
+    |--------------------=============-----|
+                         ▲
+                   Start of Solo
 
 ### Player
 
