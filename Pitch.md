@@ -1,34 +1,24 @@
-# Meta
+# Prelude
 
 The pitch should be read from the beginning to end.
 
-Any subtitles or diagrams should be not be spoken. Everything else may be spoken. It is recommended that you practice pacing the pitch. You may access a voice recording of Josh giving the pitch [here (link pending)]().
-
-The beginning of the pitch must be adapted if spoken by anyone other than Josh.
+Any subtitles or diagrams should be not be spoken. Everything else may be spoken. You may access a voice recording of Josh giving the pitch [here (link pending)]().
 
 # Pitch
 
-## Introduction _- needs revision_
+## Introduction
 
-My name is [Josh](https://www.linkedin.com/in/joshschultheiss/). I am a computer engineer who adores the potential of software.
-
-I prefer to listen to music with technology that premiered in 1931: the phonograph disk record.
-
-## Vinyl _- needs revision_
-
-As it turns out, so do many others.
+For many serious music listeners, the _vinyl listening experience_ is more compelling than the _digital listening experience_.
 
 <a href="https://www.statista.com/chart/7699/lp-sales-in-the-united-states/" title="Infographic: The Vinyl Comeback Continues | Statista"><img src="https://cdn.statcdn.com/Infographic/images/normal/7699.jpeg" alt="Infographic: The Vinyl Comeback Continues | Statista" height="384px" height="auto" style="width: 100%; height: auto !important; max-width:960px;-ms-interpolation-mode: bicubic;"/></a>
 
-As a software engineer who loves vinyl, the following question weighs heavy on my mind:
+With a vinyl record, you get a cool collectable item with liner notes, extra artwork, and a heartfelt _thank you_ from the artist for the financial support.
 
-> **"Why is the vinyl listening experience more compelling than the digital listening experience?"**
-
-Back in 2019, I began my mission to put vinyl records back into obsolescence. **The world deserves a better digital music listening experience.**
+Given the **limitless possibilities** of our digital world, how is it that USPS is delivers the good stuff and not the internet?
 
 ## About
 
-Jukebox Radio is the _next generation of technology_ that people will use to _listen to music_.
+Jukebox Radio is the _next generation of technology_ that music enthusiasts will use to _support and listen to music_.
 
     Timeline graphic
 
@@ -49,7 +39,7 @@ So, in the telling of _what_ Jukebox Radio does, you must understand _who_ Jukeb
 
       ( Recording artists )
 
-Firstly, artists. Artists need a new way to incentivize consumers to pay for their music. Existing solutions, like Bandcamp, are practically just a donation page. Consumers have no incentive to purchase music on Bandcamp considering they can stream it "for free" through Spotify.
+Firstly, artists. Artists need a new way to incentivize consumers to pay for their music _online_. Existing solutions, like Bandcamp, are practically just a donation page. Consumers have no incentive to purchase music on Bandcamp considering they can stream it "for free" through Spotify.
 
 Jukebox Radio allows artists to market and sell their music through a new proprietary multi-media format.
 
@@ -74,26 +64,22 @@ The second group is a superset of artists. The superset is the professional musi
         ( Music curators )
       }
 
-The third group is another subset of music educators. This third group is an endangered species. Endangered due to the capitalistic structure of our society which has seized control of music distribution channels. **The third group is music curators**.
+The third group is another subset of music educators. This third group is an endangered species: _music curators_.
 
-Let me be explicit: Jukebox Radio aims to free music creators from the binds of the capitalist class. Perhaps ironically, I believe this to be the main value proposition of Jukebox Radio.
+As it stands, the music distribution system is totally rigged. Jukebox Radio aims to create a whole new generation of music curators outside the binds of the capitalist owning class. Jukebox Radio decentralizes and democratizes the ability to curate music.
 
-Jukebox Radio decentralizes and democratizes the ability too curate and share music.
+Start listening to **sessions** curated by humans.
 
-Stop listening to the algorithm.
+Stop listening to playlists curated by big money.
 
-Start listening to Jukebox Radio **sessions** - made by humans.
-
-If that wasn't sexy enough for you, then you can think of Jukebox Radio as the team who figured out how to do "Twitch for music streaming." I can't wait until you subscribe to your first Jukebox Radio streamer.
+If that isn't sexy enough for you, then you can think of Jukebox Radio as the team who figured out how to do "Twitch for music streaming." I can't wait until you subscribe to your first Jukebox Radio curator.
 
 ## Operations
 
 A quick word on how Jukebox Radio is run.
 
-Jukebox Radio radio is entirely open source. All internal operations are publicly posted on the internet. This includes everything from the source code of the software to the finances of the company.
+Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support development.
 
-The hosted service provided on `https://jukebox.radio` will be provided free of charge to all users. Jukebox Radio never takes a cut of the sales that happen on the platform.
+The application itself will be provided free of charge to all users. Jukebox Radio never takes a cut out of the artist's paycheck.
 
-## Profitability
-
-So, how does Jukebox Radio make money? Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support further development.
+Jukebox Radio is also entirely open source. Most companies operate privately behind closed doors. Jukebox Radio is the opposite. Everything is done out in the open. The code is on GitHub for anyone to see. The financials are public so you can see where money is being spent.
