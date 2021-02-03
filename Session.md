@@ -1,5 +1,7 @@
 ## Synopsis
 
+A session is the main user interface of Jukebox Radio. It is where a user goes to listen to music.
+
 ## Music services
 
 Jukebox Radio allows users to listen to music from the following services. Additional music services can be found listed on the [feature requests wiki page](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#music-services).
