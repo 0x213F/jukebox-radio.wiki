@@ -8,7 +8,7 @@ The Jukebox Radio application is non-commercial.
 
 ### Is there a risk that Spotify will terminate Jukebox Radio's API access?
 
-Yes.
+Yes. [(Terms)](https://developer.spotify.com/terms/)
 
 ## YouTube
 
