@@ -138,6 +138,10 @@ Relevant updates to the player will be shown in the feed. This is done to give t
 * Intervals encountered
 * The latest relevant action (e.g. the session is paused)
 
+## Live streaming
+
+[_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#live-streaming)
+
 ## Settings
 
 ### Idle after queue
