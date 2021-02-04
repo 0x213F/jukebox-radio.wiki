@@ -6,6 +6,8 @@
 ***
 
 [**Pitch**](https://github.com/0x213F/jukebox-radio/wiki/Pitch)
+<br><br>
+[**Definitions**](https://github.com/0x213F/jukebox-radio/wiki/Definitions)
 <br>
 
 ***
@@ -21,8 +23,6 @@
 
 ***
 
-[**Definitions**](https://github.com/0x213F/jukebox-radio/wiki/Definitions)
-<br><br>
 [**Frequently asked questions**](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions)
 <br><br>
 [**Feature requests**](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests)
