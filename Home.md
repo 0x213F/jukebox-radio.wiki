@@ -17,8 +17,4 @@ If you are new here, then this is the right place to be. Here are some education
 From here you may access links to all internal operations
 
 1. [Django code (back-end)](https://github.com/0x213F/jukebox-radio-django)
-   1. [Active discussion board](https://github.com/0x213F/jukebox-radio-django/discussions/12)
-   1. [Live website](https://prod.jukeboxrad.io)
 1. [React code (front-end)](https://github.com/0x213F/jukebox-radio-react)
-   1. [Active discussion board](https://github.com/0x213F/jukebox-radio-react/discussions/5)
-   1. [Live website](https://jukeboxrad.io)
