@@ -14,7 +14,7 @@
 
 [**Sessions**](https://github.com/0x213F/jukebox-radio/wiki/Sessions)
 <br><br>
-**Profiles** - _coming soon_
+[**Profiles**](https://github.com/0x213F/jukebox-radio/wiki/Profiles)
 <br><br>
 **Sounds** - _coming soon_
 <br><br>
