@@ -12,11 +12,11 @@
 
 [**Sessions**](https://github.com/0x213F/jukebox-radio/wiki/Sessions)
 <br><br>
-**Profiles** - _coming soon!_
+**Profiles** - _coming soon_
 <br><br>
-**Sounds** - _coming soon!_
+**Sounds** - _coming soon_
 <br><br>
-**Lights** - _coming soon!_
+**Lights** - _coming soon_
 <br><br>
 
 ***
