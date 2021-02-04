@@ -140,7 +140,17 @@ Relevant updates to the player will be shown in the feed. This is done to give t
 * Intervals encountered
 * The latest relevant action (e.g. the session is paused)
 
-## Live streaming
+## Recording _- not yet implemented_
+
+A session may be recorded. Saved sessions can be played back at a later time and shared publicly.
+
+[_Django technical specifications_](https://github.com/0x213F/jukebox-radio-django/issues/14)
+
+[_React technical specifications_](https://github.com/0x213F/jukebox-radio-react/issues/6)
+
+[_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#live-streaming)
+
+## Live streaming _- not yet implemented_
 
 [_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#live-streaming)
 
@@ -161,3 +171,13 @@ Default: `True`
 This value signifies wether the voice recordings should be spoken. When spoken, the playback volume dims to allow the voice recording to be heard.
 
 When this value is `False`, the voice recording is not spoken. In lieu, the user may read the voice recording transcription.
+
+### Focus mode
+
+Default: `Off`
+
+This value signifies wether the feed should be put in focus mode.
+
+In focus mode, the feed is _completely empty_. Both historical items and player updates are not displayed. Text comments and voice recordings which are newly created dissipate shortly after being recorded.
+
+There is one small technical detail about focus mode. This value may not be changed if the active session is currently recording.
