@@ -21,7 +21,7 @@
 
 ***
 
-[**Terminology**](https://github.com/0x213F/jukebox-radio/wiki/Terminology)
+[**Definitions**](https://github.com/0x213F/jukebox-radio/wiki/Definitions)
 <br><br>
 [**Frequently asked questions**](https://github.com/0x213F/jukebox-radio/wiki/Frequently-asked-questions)
 <br><br>
