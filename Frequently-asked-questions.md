@@ -14,23 +14,13 @@ In its current state, most of the UX is placeholder. Most of the features that h
 
 ### What is "Sounds?"
 
-Sounds is a feature proposal that would allow a user to create and loop music from inside Jukebox Radio.
-
-* Sounds would work in tandem with live-streaming - a user could build a beat live.
-* Sounds would be collaborative - two users could collaborate on a beat from 2 different computers.
-* Sounds would be able to take microphone input - and apply filters to it.
-* Sounds would be able to take MIDI input.
+[_Feature request_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#sounds)
 
 Due to a shortage of engineering resources, there is no timeline for when this feature will be implemented.
 
 ### What is "Lights?"
 
-Lights is a feature proposal that would allow a user to sync smart lights with their music.
-
-* Lights would work in tandem with live-streaming - a user could build control lights live.
-* Lights would be collaborative - two users could collaborate and keep 2 houses smart lights in sync at the same time.
-* Lights would be adaptive and accommodating - a light setup would work with anywhere from 3 to 30+ lights.
-* Lights would be able to take MIDI input - and map to light controls.
+[_Feature request_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#lights)
 
 Due to a shortage of engineering resources, there is no timeline for when this feature will be implemented.
 
