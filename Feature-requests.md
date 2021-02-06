@@ -41,7 +41,7 @@ The user may markup words in a text comment. They may add the following style:
 * <u>Underline</u>
 * `Highlighted`
 
-This feature was fully implemented using [Rough Notation](https://roughnotation.com/), but the feature has since been pulled due to buggy behavior.
+This feature was fully implemented using [Rough Notation](https://roughnotation.com/), but the feature has since been pulled due to buggy behavior. When this feature is re-opened, it should probably just be re-implemented with simple HTML tags.
 
 ## Live streaming
 
