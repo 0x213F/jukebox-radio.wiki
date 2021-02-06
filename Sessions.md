@@ -142,6 +142,8 @@ Relevant updates to the player will be shown in the feed. This is done to give t
 
 ## Recording _- not yet implemented_
 
+This feature is selected for development. Estimated release date is 03/01/2021. It has not yet been implemented due a shortage of engineering resources.
+
 A session may be recorded. Saved sessions can be played back at a later time and shared publicly.
 
 [_Django technical specifications_](https://github.com/0x213F/jukebox-radio-django/issues/14)
@@ -151,6 +153,8 @@ A session may be recorded. Saved sessions can be played back at a later time and
 [_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#live-streaming)
 
 ## Live streaming _- not yet implemented_
+
+This feature is selected for development. It has not yet been implemented due a shortage of engineering resources.
 
 [_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#live-streaming)
 
