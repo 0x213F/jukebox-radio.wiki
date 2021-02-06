@@ -1,3 +1,17 @@
+## Platform
+
+### What kind of application is Jukebox Radio?
+
+Right now, Jukebox Radio is a web application.
+
+Due to a lack of engineering resources, Jukebox Radio is not currently available as a desktop or mobile application. Hopefully in the future we may grow to support every platform!
+
+### What is the design status of Jukebox Radio?
+
+There are no currently no designs for the application.
+
+In its current state, most of the UX is placeholder. Most of the features that have gone into Jukebox Radio have at least some UX premeditated. Ideally, the UX would be made more concrete before design is implemented.
+
 ## Spotify
 
 ### How is a Jukebox Radio instance allowed to use the Spotify API? Is this a commercial application?
