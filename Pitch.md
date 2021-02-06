@@ -2,21 +2,15 @@
 
 The pitch should be read from the beginning to end.
 
-Any subtitles or diagrams should be not be spoken. Everything else may be spoken. You may access a voice recording of Josh giving the pitch [here (link pending)]().
+Any subtitles or diagrams should be not be spoken. Everything else may be spoken. You may access a voice recording of Josh giving the pitch here (link pending).
 
 # Pitch
 
 ## Introduction
 
-For many serious music listeners, the _vinyl listening experience_ is more compelling than the _digital listening experience_.
+Apple Music, Spotify, YouTube Music, Tidal… All of these are streaming services. They provide **music as a service**. Jukebox Radio provides **music as an experience**. 
 
-<a href="https://www.statista.com/chart/7699/lp-sales-in-the-united-states/" title="Infographic: The Vinyl Comeback Continues | Statista"><img src="https://cdn.statcdn.com/Infographic/images/normal/7699.jpeg" alt="Infographic: The Vinyl Comeback Continues | Statista" height="384px" height="auto" style="width: 100%; height: auto !important; max-width:960px;-ms-interpolation-mode: bicubic;"/></a>
-
-With a vinyl record, you get a cool collectable item with liner notes, extra artwork, and a heartfelt _thank you_ from the artist for the financial support.
-
-Given the **limitless possibilities** of our digital world, how is it that USPS is delivers the good stuff and not the internet?
-
-## About
+## Summary
 
 Jukebox Radio is the _next generation of technology_ that music enthusiasts will use to _support and listen to music_.
 
@@ -27,11 +21,11 @@ Jukebox Radio is the _next generation of technology_ that music enthusiasts will
 
 It is **unlike anything you have ever seen before**.
 
-Jukebox Radio will use technology to _engage_ the listener in an entirely new way. Jukebox Radio will also open up entirely new revenue channels in the music industry.
+Jukebox Radio will use technology to _engage_ the listener in an entirely new way. Jukebox Radio will open up entirely new revenue channels in the music industry.
 
-## Motivation
+## About
 
-So, in the telling of _what_ Jukebox Radio does, you must understand _who_ Jukebox Radio was built for. Jukebox Radio was built with 3 specific groups in mind.
+Jukebox Radio immerses the listener into their music through our _Sessions_ platform. _Sessions_ takes the listener behind the scenes of the art. This is done through 3 separate journeys, with each journey acting as a pipeline to the next.
 
 ### Recording artists
 
