@@ -21,6 +21,8 @@ Sounds is a feature proposal that would allow a user to create and loop music fr
 * Sounds would be able to take microphone input - and apply filters to it.
 * Sounds would be able to take MIDI input.
 
+Due to a shortage of engineering resources, there is no timeline for when this feature will be implemented.
+
 ### What is "Lights?"
 
 Lights is a feature proposal that would allow a user to sync smart lights with their music.
@@ -29,6 +31,8 @@ Lights is a feature proposal that would allow a user to sync smart lights with t
 * Lights would be collaborative - two users could collaborate and keep 2 houses smart lights in sync at the same time.
 * Lights would be adaptive and accommodating - a light setup would work with anywhere from 3 to 30+ lights.
 * Lights would be able to take MIDI input - and map to light controls.
+
+Due to a shortage of engineering resources, there is no timeline for when this feature will be implemented.
 
 ## Spotify
 
