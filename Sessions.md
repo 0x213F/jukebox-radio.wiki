@@ -29,11 +29,11 @@ Users may manually upload audio files. Jukebox Radio securely stores and manages
 
 ## Player
 
-[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Terminology#player)
+[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Definitions#player)
 
 ### Default configuration
 
-The session has a queue, which is initially empty. Tracks and collections ([definition](https://github.com/0x213F/jukebox-radio/wiki/Terminology#collection)) may be added to the queue.
+The session has a queue, which is initially empty. Tracks and collections ([definition](https://github.com/0x213F/jukebox-radio/wiki/Definitions#collection)) may be added to the queue.
 
 Since the queue is initially empty, nothing is initially playing when a session is loaded for the first time. When the first item is added to the queue, it is not automatically played. This behavior is intentional. This allows the user to _prepare the queue_ before _listening to it_.
 
@@ -73,7 +73,7 @@ A user may search across all services to add music to the queue.
 
 ### Markers
 
-[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Terminology#marker)
+[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Definitions#marker)
 
 Users may create and delete markers at various positions in a track. For example, a user may decide to drop a marker at the start of a verse.
 
@@ -90,7 +90,7 @@ Markers persist outside of a queue instance. For example, consider the following
 
 ### Intervals
 
-[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Terminology#interval)
+[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Definitions#interval)
 
 Users may create and delete intervals in a queued track. These intervals reflect how the track will be played back. The interval types supported include:
 
@@ -118,7 +118,7 @@ While managing the queue, collection queue items may be expanded and collapsed. 
 
 ## Feed
 
-[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Terminology#player)
+[_Definition_](https://github.com/0x213F/jukebox-radio/wiki/Definitions#player)
 
 ### Text comments
 
