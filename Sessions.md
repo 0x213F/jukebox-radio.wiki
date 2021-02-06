@@ -126,6 +126,10 @@ The user may create text comments while music is playing **or paused**.
 
 Historical text comments (relative to the currently playing track) will also be displayed.
 
+### Text comment modifications _- not yet implemented_
+
+[_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#text-comment-modifications)
+
 ### Voice recordings
 
 The user may create voice recordings while music is playing. The voice recording is also transcribed to text.
