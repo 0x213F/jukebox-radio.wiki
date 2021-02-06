@@ -39,7 +39,7 @@ The user may markup words in a text comment. They may add the following style:
 * **Bold**
 * ~Strikethrough~
 * <u>Underline</u>
-* <mark style="background-color: yellow;">Highlight</mark>
+* <span style="background-color: #FFFF00">Highlighted</span>
 
 This feature was fully implemented using [Rough Notation](https://roughnotation.com/), but the feature has since been pulled due to buggy behavior.
 
