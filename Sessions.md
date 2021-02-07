@@ -126,9 +126,17 @@ The user may create text comments while music is playing **or paused**.
 
 Historical text comments (relative to the currently playing track) will also be displayed.
 
-### Text comment modifications _- not yet implemented_
+### Text comment modifications
 
-[_Feature requests_](https://github.com/0x213F/jukebox-radio/wiki/Feature-requests#text-comment-modifications)
+The user may markup words in a text comment. They may add the following style:
+
+* **Bold**
+* ~Strikethrough~
+* _Italicize_
+
+Styles are applied after submitting the text comment. To apply the style, a user must select the text they want to markup. A tooltip will appear above the selected text with buttons allowing the user to choose what style to apply to their selection.
+
+This feature was originally implemented using [Rough Notation](https://roughnotation.com/), but the feature has since been modified due to a lack of engineering resources.
 
 ### Voice recordings
 
