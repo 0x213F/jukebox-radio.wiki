@@ -46,6 +46,10 @@ This feature was originally implemented using [Rough Notation](https://roughnota
 
 Allow a user to live stream their session. Live streaming is not currently supported due to a lack of engineering resources.
 
+### Personal feed
+
+Only display personal comments on a live session. This would be useful in the case where group of musicians are playing together. On individual devices, people can view their notes live as they are playing their music.
+
 # Sounds
 
 Sounds is a feature proposal that would allow a user to create and loop music from inside Jukebox Radio.
