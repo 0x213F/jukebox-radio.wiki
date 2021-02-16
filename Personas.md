@@ -20,3 +20,13 @@ Gets turned into this:
 ![ABC Notation](https://github.com/0x213F/jukebox-radio/blob/main/abc-notation-example.png?raw=true)
 
 As Josh sits down to play the drums, he puts on his headphones and fires up Jukebox Radio. As he plays along with the music, all of the notes he previously wrote pop up at just the right time.
+
+## The entrepreneur
+
+Gabby is a vocalist and recording artist. In real life, Gabby has no problem converting a stranger into a fan of her music. She is able to articulately explain her art in casual conversation. She is a breathtaking performer. As such, Gabby has developed a loyal following of "real music fans" who are able to appreciate the true value of her art.
+
+As an independent artist, Gabby feels like she is at a disadvantage. Despite her ability to captivate an audience in real life, she has struggled to captivate an audience through the internet.
+
+Gabby has finally found a solution to her problem. She is releasing her new album as _an experience_ through Jukebox Radio.
+
+Listening to the album is a podcast-like experience.
