@@ -73,7 +73,3 @@ If that isn't sexy enough for you, then you can think of Jukebox Radio as the te
 A quick word on how Jukebox Radio is run.
 
 Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support development.
-
-The application itself will be provided free of charge to all users. Jukebox Radio never takes a cut out of the artist's paycheck.
-
-Jukebox Radio is also entirely open source. Most companies operate privately behind closed doors. Jukebox Radio is the opposite. Everything is done out in the open. The code is on GitHub for anyone to see. The financials are public so you can see where money is being spent.
