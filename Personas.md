@@ -21,6 +21,8 @@ Gets turned into this:
 
 As Josh sits down to play the drums, he puts on his headphones and fires up Jukebox Radio. As he plays along with the music, all of the notes he previously wrote pop up at just the right time.
 
+Jukebox Radio's advanced playback features especially come in handy. For all of the MP3 uploads that Josh plays, he is able to "mute the drums" so he can play over it.
+
 ## The entrepreneur
 
 Gabby is a vocalist and recording artist. In real life, Gabby has no problem converting a stranger into a fan of her music. She is able to articulately explain her art in casual conversation. She is a breathtaking performer. As such, Gabby has developed a loyal following of "real music fans" who are able to appreciate the true value of her art.
@@ -29,4 +31,4 @@ As an independent artist, Gabby feels like she is at a disadvantage. Despite her
 
 Gabby has finally found a solution to her problem. She is releasing her new album as _an experience_ through Jukebox Radio.
 
-Listening to the album is a podcast-like experience.
+Through Jukebox Radio, Gabby can engage listeners with a behind-the-scenes look into her music. She can pin text comments to tracks, record voice overs explaining the music. She is going an extra step and adding some sheet music 
