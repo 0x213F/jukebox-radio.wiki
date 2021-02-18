@@ -21,7 +21,9 @@ Gets turned into this:
 
 As Josh sits down to play the drums, he puts on his headphones and fires up Jukebox Radio. As he plays along with the music, all of the notes he previously wrote pop up at just the right time.
 
-Jukebox Radio's advanced playback features especially come in handy. For all MP3 uploads, Jukebox Radio allows Josh to "mute the drums." Since only MP3 files can be separated into stems, Josh is more willing to purchase digital music. He always buys music on iTunes and then uploads it to Jukebox Radio. He wishes Jukebox Radio would sell the music so the process would be easier.
+Jukebox Radio's advanced playback features especially come in handy. For all MP3 uploads, Jukebox Radio allows Josh to "mute the drums."
+
+Since only MP3 files can be separated into stems, Josh is more willing to purchase digital music. He always buys music on iTunes and then uploads it to Jukebox Radio. He wishes Jukebox Radio would sell the music so the process would be easier.
 
 ## The entrepreneur
 
