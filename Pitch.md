@@ -65,4 +65,6 @@ But for Jukebox Radio to succeed in its goal, Jukebox Radio needs to build commu
 
 ### Conclusion
 
-Jukebox Radio is at the intersection of arts and technology. We aim to build a community of engineers that builds technology for a community of musicians. 
+Jukebox Radio is at the intersection of arts and technology. Jukebox Radio aims to build technology that enhances the human experience.
+
+We hope that you get involved with us in whatever capacity you see fit. Wether you choose to try out our software, volunteer to build features, join the MBC so that you can have a voice in what kind of music platform you want to see built, or donate to keep the lights on, we appreciate you for joining us in creating a better world for music.
