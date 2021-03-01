@@ -8,13 +8,13 @@ Any subtitles or diagrams should be not be spoken. Everything else may be spoken
 
 ## Context
 
-The public's perception of _how music works_ is deeply rooted in **closed-mindedness and ignorance**. To me this comes as no surprise. For one, there is a severe lack of music education in American schooling, and for two, all of the capitalistic apparatuses built to sustain the music industry ignore the issue of education all together.
+The norm for how people consume music is deeply rooted in **closed-mindedness and ignorance**. To me this comes as no surprise. For one, there is a severe lack of music education in American schooling, and for two, all of the capitalistic apparatuses built to sustain the music industry ignore the issue of education all together.
 
 Ask yourself:
 
-- Do I know someone that does not like rap? Might that person have racial or cultural biases?
+- Do I know anyone that does not like rap? Might that type of person have racial or cultural biases?
 - Do I know anyone who refuses to listen to music outside of their comfort zone?
-- Do I obsess over a band that others just seem incapable of comprehending?
+- Is there a genre of music that people others dismiss all together?
 
 These are all symptoms of our **closed-minded and ignorant** society. This system has to be _revolutionized_.
 
@@ -34,51 +34,33 @@ Jukebox Radio is a tool that artists and creatives can use to _engage_ and _educ
 
 ## About
 
-At the core of it all is our _Sessions_ platform. _Sessions_ takes the listener to a deeper appreciation for art and culture.
+At the core of it all is our _Sessions_ platform. A _Session_ is an **entirely new proprietary multi-media format** that takes the listener to a deeper appreciation of art and culture.
 
 To explain what a _Session_ is, let me take you through **three separate journeys**, with each journey acting as a pipeline to the next.
 
-### Recording artists
+### Creators
 
-Firstly, music has to be created. Artists and their unsung heros (such as producers, lyricists, and engineers) all have a hand in the final result.
+The first journey starts at the beginning: where music is created. Creators can use _Sessions_ to supplement their music with liner notes, sheet music, and lyrics. They can give an intimate behind-the-scenes tour of how the music was made with voice overs and text comments. They can also contextualize their music sharing music that they listened to that inspired them.
 
-However, despite all the hard work that goes into an album, 
+In short, _Sessions_ give creators an opportunity to turn a _casual listener_ into an _active listener_.
 
-Jukebox Radio allows artists to market and sell their music through a new proprietary multi-media format.
+### Educator
 
-Artists may record and sell **sessions**, which are akin to "radio shows." In a **session**, the artist may annotate their music with text comments and voice overs. In short, you may think of a **session** as a juiced up version of a "reaction video" that you may find on YouTube.
+Once the music has been released and annotated by artists, the journey continues with cultural leaders and music educators. The _Sessions_ interface is a _tool_ designed for education and comprehension. Educators can notate audio tracks with comments, voice overs, music scores, and more. Imagine the difference between _Spotify's_ "Rap Caviar" and an online course on _Jukebox Radio_ curated by an African-American studies professor.
 
-### Music educators
+### Curators
 
-    Set graphic
-
-      { Music educators
-        ( Recording artists )
-      }
-
-The second group is a superset of artists. The superset is the professional music educator. Jukebox Radio is designed to be a tool which music educators can use. They can record and share **sessions** with their students.
-
-### Music Curators
-
-    Set graphic
-
-      { Music educators
-        ( Recording artists )
-        ( Music curators )
-      }
-
-The third group is another subset of music educators. This third group is an endangered species: _music curators_.
-
-As it stands, the music distribution system is totally rigged. Jukebox Radio aims to create a whole new generation of music curators outside the binds of the capitalist owning class. Jukebox Radio decentralizes and democratizes the ability to curate music.
-
-Start listening to **sessions** curated by humans.
-
-Stop listening to playlists curated by big money.
-
-If that isn't sexy enough for you, then you can think of Jukebox Radio as the team who figured out how to do "Twitch for music streaming." I can't wait until you subscribe to your first Jukebox Radio curator.
+That brings us right to the end of the road. The music curator. Someone who studies music and curates it into unique and digestable stories. We aim to bring a revival of the radio show host.
 
 ## Operations
 
-A quick word on how Jukebox Radio is run.
+So, we hope that _Sessions_ will help lead people to a deeper understanding and appreciation. But for _Sessions_ to succeed in its goal, Jukebox Radio needs to build community partnerships. In order to do that:
 
-Jukebox Radio is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support development.
+- All of the software that Jukebox Radio makes is entirely free and open source.
+- Jukebox Radio never takes a cut of artists profits.
+- We have a Musician's Benefit Counsel, which meets once per month to democratically direct the development of Jukebox Radio. Any musician or allied worker is welcome to join the Musician's Benefit Counsel.
+- In order to sustain this effort, Jukebox Radio is is community funded. Donations are collected [online](https://github.com/sponsors/0x213F) in order to support further development.
+
+### Conclusion
+
+Jukebox Radio is at the intersection of arts and technology. We aim to build a community of engineers that builds technology for a community of musicians. 
