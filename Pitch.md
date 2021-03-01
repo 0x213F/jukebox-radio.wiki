@@ -1,4 +1,4 @@
-# Prelude
+### Prelude
 
 The pitch should be read from the beginning to end.
 
@@ -6,34 +6,43 @@ Any subtitles or diagrams should be not be spoken. Everything else may be spoken
 
 # Pitch
 
+## Context
+
+The public's perception of _how music works_ is deeply rooted in **closed-mindedness and ignorance**. To me this comes as no surprise. For one, there is a severe lack of music education in American schooling, and for two, all of the capitalistic apparatuses built to sustain the music industry ignore the issue of education all together.
+
+Ask yourself:
+
+- Do I know someone that does not like rap? Might that person have racial or cultural biases?
+- Do I know anyone who refuses to listen to music outside of their comfort zone?
+- Do I obsess over a band that others just seem incapable of comprehending?
+
+These are all symptoms of our **closed-minded and ignorant** society. This system has to be _revolutionized_.
+
 ## Introduction
 
-Apple Music, Spotify, YouTube Music, Tidal… All of these are streaming services. They provide **music as a service**. Jukebox Radio provides **music as an experience**. 
+Jukebox Radio provides **music as an experience**. 
 
 ## Summary
 
-Jukebox Radio is the _next generation of technology_ that music enthusiasts will use to _support and listen to music_.
+Jukebox Radio is a tool that artists and creatives can use to _engage_ and _educate_ the listener in an entirely new way. Jukebox Radio is the _next generation of technology_ that is **unlike anything you have ever seen before**.
+
 
     Timeline graphic
 
     (Vinyl) -> (CD) -> (iTunes) - > (Spotify) -> (Jukebox Radio)
                                                  ^^^^^^^^^^^^^^^
 
-It is **unlike anything you have ever seen before**.
-
-Jukebox Radio will use technology to _engage_ the listener in an entirely new way. Jukebox Radio will open up entirely new revenue channels in the music industry.
-
 ## About
 
-Jukebox Radio immerses the listener into their music through our _Sessions_ platform. _Sessions_ takes the listener behind the scenes of the art. This is done through 3 separate journeys, with each journey acting as a pipeline to the next.
+At the core of it all is our _Sessions_ platform. _Sessions_ takes the listener to a deeper appreciation for art and culture.
+
+To explain what a _Session_ is, let me take you through **three separate journeys**, with each journey acting as a pipeline to the next.
 
 ### Recording artists
 
-    Set graphic
+Firstly, music has to be created. Artists and their unsung heros (such as producers, lyricists, and engineers) all have a hand in the final result.
 
-      ( Recording artists )
-
-Firstly, artists. Artists need a new way to incentivize consumers to pay for their music _online_. Existing solutions, like Bandcamp, are practically just a donation page. Consumers have no incentive to purchase music on Bandcamp considering they can stream it "for free" through Spotify.
+However, despite all the hard work that goes into an album, 
 
 Jukebox Radio allows artists to market and sell their music through a new proprietary multi-media format.
 
