@@ -28,9 +28,9 @@ Due to a shortage of engineering resources, there is no timeline for when this f
 
 ### How is a Jukebox Radio instance allowed to use the Spotify API? Is this a commercial application?
 
-The open source development by 0x213F is independent from any hosted service that serves the Jukebox Radio application.
+The Jukebox Radio application is non-commercial.
 
-The Jukebox Radio application itself is built to be non-commercial.
+The open source development by 0x213F is independent from any hosted service that serves the Jukebox Radio application.
 
 ### Is there a risk that Spotify might terminate a Jukebox Radio instance's API access?
 
