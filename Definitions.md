@@ -1,3 +1,7 @@
+### MBC
+
+MBC is short for the _Musician's Benefit Counsel_. The MBC is a democratic governing body that directs the development of Jukebox Radio. Any musician or allied worker is welcome to join the Musician's Benefit Counsel.
+
 ### Collection
 
 A collection of tracks. You can think of this as a one word version of the phrase "album or playlist." [(UML)](https://github.com/0x213F/jukebox-radio-django/blob/main/uml/db_diagram.pdf)
